@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Golden Thomas — Graphic Designer</title>
+  <meta name="description" content="Personal website / portfolio of Golden Thomas" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Golden Thomas</h1>
+        <p class="tagline">Graphic Designer and Visual Branding Specialist</p>
+      </div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero container">
+      <div class="hero-left">
+        <h2>Hi, I'm Golden Thomas</h2>
+        <p>I’m a creative designer specializing in logos, branding, digital art, and visual storytelling. I combine strategy and aesthetics to create clean, modern designs that help brands stand out and communicate clearly.</p>
+        <p class="links">
+          <a class="btn" href="https://github.com/thrillzz-point" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn outline" href="https://www.behance.net/thomastzz" target="_blank" rel="noopener">Portfolio</a>
+        </p>
+        <p class="social-links">
+          <a href="https://web.facebook.com/Golden.Thrillz/" target="_blank" rel="noopener">Facebook</a>
+          <span> · </span>
+          <a href="https://www.instagram.com/thrillzz_point/" target="_blank" rel="noopener">Instagram</a>
+        </p>
+      </div>
+      <div class="hero-right">
+        <img alt="Golden — portrait" src="./images/golden.jpg" />
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h3>About</h3>
+      <p>I'm Golden Thomas, a creative designer and aspiring software developer with a strong interest in building clean, functional, and visually engaging digital experiences. I enjoy learning by building, experimenting with ideas, and continuously improving my skills across design and programming.</p>
+
+      <div class="grid two-col">
+        <div>
+          <h4>Contact</h4>
+          <ul class="plain">
+            <li>Email: <a href="mailto:thomasgolden1258@gmail.com">thomasgolden1258@gmail.com</a></li>
+            <li>Phone: <a href="tel:08101003027">08101003027</a></li>
+            <li>Location: No.8 Okpoga Street, High-Level, Makurdi. Benue State</li>
+            <li>GitHub: <a href="https://github.com/thrillzz-point" target="_blank">github.com/thrillzz-point</a></li>
+            <li>LinkedIn: <a href="#" target="_blank">(add LinkedIn)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Education</h4>
+          <p><strong>B.Sc. Computer Science</strong><br/>Federal University Wukari — Expected 2026</p>
+          <p><strong>Secondary School Certificate</strong><br/>ECWA Secondary School — 2015–2019<br/>Christ Anglican College — 2019–2021</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="container skills">
+      <h3>Skills</h3>
+      <div class="skill-list">
+        <div class="skill"><strong>Design:</strong> Graphic design, Branding, Logo design, Digital art</div>
+        <div class="skill"><strong>Frontend:</strong> HTML5, CSS3, JavaScript</div>
+        <div class="skill"><strong>UI/UX:</strong> Wireframing, Prototyping, Figma</div>
+        <div class="skill"><strong>Tools:</strong> Adobe Illustrator, Photoshop, Figma</div>
+      </div>
+    </section>
+
+    <section id="experience" class="container experience">
+      <h3>Experience & Projects</h3>
+      <div class="card">
+        <h4>Selected Experience & Projects</h4>
+        <ul>
+          <li>Epic Graphics and prints — Graphic Designer</li>
+          <li>golden (personal brand) — Brand Identity Designer</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="gallery" class="container gallery">
+      <h3>Gallery (5 photos)</h3>
+      
+      <div class="grid photos">
+        <img alt="photo 1" src="./images/golden1.jpg" />
+        <img alt="photo 2" src="./images/golden2.jpg" />
+        <img alt="photo 3" src="./images/golden3.jpg" />
+        <img alt="photo 4" src="./images/golden4.jpg" />
+        <img alt="photo 5" src="./images/golden.jpg" />
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>Contact</h3>
+      
+    <form id="contactForm" onsubmit="return handleForm(event)">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" type="email" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" required></textarea>
+        </div>
+        <div class="form-row">
+          <button class="btn" type="submit">Send</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© Golden Thomas</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
